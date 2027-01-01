@@ -27,10 +27,12 @@ Run pacinstaller as a regular user, not as root.
 
 ## Installation
 
-Download `pacinstaller.py` and run:
+Clone the repo and run:
 
 ```bash
-python pacinstaller.py
+sudo pacman -S --needed base-devel git
+makepkg --printsrcinfo > .SRCINFO
+makepkg -si
 ```
 
 ## Usage
@@ -38,7 +40,7 @@ python pacinstaller.py
 Start pacinstaller:
 
 ```bash
-python pacinstaller.py
+pacinstaller
 ```
 
 Use the keyboard to navigate through the menus and package lists.
