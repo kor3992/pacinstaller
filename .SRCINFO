@@ -1,0 +1,16 @@
+
+pkgbase = pacinstaller
+	pkgdesc = Terminal-based package browser and installer for Arch Linux
+	pkgver = 3.0
+	pkgrel = 1
+	url = https://github.com/kor3992/PacInstaller
+	arch = any
+	license = MIT
+	makedepends = git
+	depends = python
+	depends = pacman
+	depends = sudo
+	source = pacinstaller::git+https://github.com/kor3992/PacInstaller.git#tag=v3.0
+	sha256sums = SKIP
+
+pkgname = pacinstaller
