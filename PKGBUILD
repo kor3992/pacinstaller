@@ -6,7 +6,8 @@ pkgdesc="Terminal-based package browser and installer for Arch Linux"
 arch=('any')
 url="https://github.com/kor3992/PacInstaller"
 license=('MIT')
-depends=('python' 'pacman' 'sudo' 'git')
+depends=('python' 'pacman' 'sudo')
+makedepends=('git')
 
 source=("pacinstaller::git+https://github.com/kor3992/PacInstaller.git#tag=v${pkgver}")
 sha256sums=('SKIP')
